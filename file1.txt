@@ -1,12 +1,9 @@
-change in test branch
-<<<<<<< HEAD
 change in master branch
-=======
 another change in test branch
->>>>>>> test
-<<<<<<< HEAD
+
 This line is from master branch
-=======
 This line is from test branch
->>>>>>> test
+
 change in master for rebase
+another change in test branch
+add line for rebase demo
