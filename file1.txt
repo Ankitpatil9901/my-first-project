@@ -1,2 +1,7 @@
 change in test branch
+<<<<<<< HEAD
 change in master branch
+=======
+another change in test branch
+>>>>>>> test
+This line is from test branch
